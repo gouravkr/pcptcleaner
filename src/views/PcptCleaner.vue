@@ -171,6 +171,7 @@ export default {
     },
 
     cleanMarkup(markup) {
+      debugger;
       let rows = markup.split("\n");
       let cleanRows = rows.filter((i) => i);
 

@@ -171,6 +171,7 @@ export default {
     },
 
     cleanMarkup(markup) {
+      console.log("Hello");
       let rows = markup.split("\n");
       let cleanRows = rows.filter((i) => i);
 
@@ -279,6 +280,7 @@ export default {
 
     doNothing(string) {
       console.log("doNothing called");
+      alert("Do nothing");
 
       if (this.textarea === "") {
         return null;
